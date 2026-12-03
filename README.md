@@ -1,6 +1,6 @@
-# BT360 — Custom Build (DS4 Clones, A2DP & Stability Fix)
+8# BT360 — Custom Build (DS4 Clones, A2DP & Stability Fix)
 
-> **Original Author / Оригинальный автор:** **[Tupapa2712](https://github.com)** ([Original Repository / Оригинальный репозиторий bt360](https://github.com/bt360))
+> **Original Author / Оригинальный автор:** **[Tupapa2712](https://github.com/tupapa2712/)** ([Original Repository / Оригинальный репозиторий bt360](https://github.com/Tupapa2712/bt360))
 
 [English](#english) | [Русский](#русский)
 
@@ -48,7 +48,7 @@ A custom community build of the **BT360** Bluetooth system plugin for Xbox 360 (
 ---
 
 ### Installation
-1. Download `bt360.xex` from the [Releases](../../releases) page (and `bt360_manager.xex` from the original repository by [Tupapa2712](https://github.com/bt360) if not already installed).
+1. Download `bt360.xex` from the [Releases](../../releases) page (and `bt360_manager.xex` from the original repository (https://github.com/Tupapa2712/bt360) if not already installed).
 2. Copy `bt360.xex` to `Hdd1:\bt360.xex`.
 3. Add `plugin1 = Hdd:\bt360.xex` to your `launch.ini` (via DashLaunch) and reboot the console.
 
@@ -60,7 +60,7 @@ A custom community build of the **BT360** Bluetooth system plugin for Xbox 360 (
 Кастомная сборка системного Bluetooth-плагина **BT360** для Xbox 360 (RGH / JTAG), протестированная на ядре `2.0.17559.0` с адаптером `CSR8510 A10` (`0A12:0001`).
 
 > **Авторство и благодарности:**  
-> Сборка основана на оригинальном проекте **[bt360](https://github.com/bt360)** от разработчика **[Tupapa2712](https://github.com)**. Вся базовая архитектура, портирование BTstack, хуки XInput и захват звука A2DP принадлежат **Tupapa2712**.
+> Сборка основана на оригинальном проекте **[bt360](https://github.com/Tupapa2712/bt360)** от разработчика **[Tupapa2712](https://github.com/tupapa2712/)**. Вся базовая архитектура, портирование BTstack, хуки XInput и захват звука A2DP принадлежат **Tupapa2712**.
 
 ### Что исправлено и улучшено
 
@@ -94,6 +94,6 @@ A custom community build of the **BT360** Bluetooth system plugin for Xbox 360 (
   Из-за аппаратного лимита буферов самого чипа `CSR8510 A10` (4 ACL-буфера по 310 байт на шине USB 1.1) можно использовать **либо 1 геймпад + наушники**, **либо 2 геймпада одновременно, но без наушников** — при этом всё напрямую зависит от конкретного железа, Bluetooth-адаптера, специфики и оригинальности устройств.
 
 ### Установка
-1. Скачайте готовый `bt360.xex` со страницы [Releases](../../releases) (а также менеджер `bt360_manager.xex` из оригинального репозитория [Tupapa2712](https://github.com/bt360), если он ещё не установлен).
+1. Скачайте готовый `bt360.xex` со страницы [Releases](../../releases) (а также менеджер `bt360_manager.xex` из оригинального репозитория [Tupapa2712](https://github.com/Tupapa2712/bt360), если он ещё не установлен).
 2. Скопируйте `bt360.xex` в корень внутреннего диска: `Hdd1:\bt360.xex`.
 3. Пропишите `plugin1 = Hdd:\bt360.xex` в файле `launch.ini` (через DashLaunch) и перезагрузите приставку.
