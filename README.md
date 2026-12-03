@@ -12,7 +12,7 @@
 A custom community build of the **BT360** Bluetooth system plugin for Xbox 360 (RGH / JTAG), tested on Retail Kernel `2.0.17559.0` with a `CSR8510 A10` (`0A12:0001`) dongle.
 
 > **Credits & Original Author:**  
-> This project is based on **[bt360](https://github.com/bt360)** created by **[Tupapa2712](https://github.com)**. All credit for the core architecture, static BTstack port, XInput detours, and A2DP audio capture goes to **Tupapa2712**.
+> This project is based on **[bt360](https://github.com/Tupapa2712/bt360)** created by **[Tupapa2712](https://github.com/tupapa2712/)**. All credit for the core architecture, static BTstack port, XInput detours, and A2DP audio capture goes to **Tupapa2712**.
 
 ### What Was Fixed & Changed
 
